@@ -1,0 +1,3 @@
+Recursion is when a function calls itself. 
+It keeps calling until it stops. 
+Now let’s directly look at merge sort recursion.
